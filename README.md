@@ -13,7 +13,7 @@
 - 💼 **Former IT Intern** at **Maple Leaf Cement Factory Limited** (Oracle APEX, PL/SQL, Network & Hardware Maintenance).  
 - 🎓 **BS Software Engineering Student (7th Semester)** at Virtual University of Pakistan.  
 - 💻 Specialized in **Enterprise Web Applications (Oracle APEX, PL/SQL)**, **Database Design (SQL)**, and **Data Analytics (Power BI, Python)**.  
-- 🧾 [**View / Download My Resume**](https://drive.google.com/file/d/1tDcBDknRSJdy1E9fJImNxnk7lydfjUO5/view?usp=sharing)  
+- 🧾 [**View / Download My Resume**]([https://drive.google.com/file/d/1tDcBDknRSJdy1E9fJImNxnk7lydfjUO5/view?usp=sharing](https://drive.google.com/file/d/19eK1s8BeGqm79CfB3FZsF80TS4Si09TS/view?usp=drive_link))  
 - 🌐 [**Visit My Live Portfolio Website**](https://kaleemullahsabir.github.io/portfolio/)  
 
 ---
